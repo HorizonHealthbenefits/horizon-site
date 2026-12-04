@@ -1,0 +1,36 @@
+{
+  "rewrites": [
+    {
+      "source": "/request-a-call",
+      "destination": "https://crm.horizonhealthbenefitsllc.com/lead-form.html"
+    },
+    {
+      "source": "/lead-form-calendar.js",
+      "destination": "https://crm.horizonhealthbenefitsllc.com/lead-form-calendar.js"
+    },
+    {
+      "source": "/assets/agents/:file",
+      "destination": "https://crm.horizonhealthbenefitsllc.com/assets/agents/:file"
+    },
+    {
+      "source": "/privacy",
+      "destination": "https://crm.horizonhealthbenefitsllc.com/privacy.html"
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "https://crm.horizonhealthbenefitsllc.com/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "https://crm.horizonhealthbenefitsllc.com/terms.html"
+    },
+    {
+      "source": "/terms.html",
+      "destination": "https://crm.horizonhealthbenefitsllc.com/terms.html"
+    },
+    {
+      "source": "/lead-form.html",
+      "destination": "https://crm.horizonhealthbenefitsllc.com/lead-form.html"
+    }
+  ]
+}
