@@ -93,12 +93,12 @@ h2 { font-size: clamp(30px, 4vw, 44px); }
 
 /* ---------- hero ---------- */
 .hero { position: relative; overflow: hidden; padding: 120px 0 112px; }
-.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 78% center; }
+.hero-bg { position: absolute; top: 0; right: 0; width: 64%; height: 100%; object-fit: cover; object-position: 62% 30%; }
 .hero-fade {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(100deg, #fff 0%, #fff 34%, rgba(255,255,255,.9) 45%, rgba(255,255,255,.45) 62%, rgba(255,255,255,0) 85%),
+    linear-gradient(90deg, #fff 0%, #fff 38%, rgba(255,255,255,.75) 46%, rgba(255,255,255,0) 60%),
     linear-gradient(0deg, #fff 0%, rgba(255,255,255,0) 16%);
 }
 .hero .wrap { position: relative; z-index: 2; }
@@ -202,6 +202,7 @@ h2 { font-size: clamp(30px, 4vw, 44px); }
   section { padding: 72px 0; }
   .site-nav .navlink { display: none; }
   .hero { padding: 72px 0 64px; }
+  .hero-bg { width: 100%; }
   .hero-fade { background: linear-gradient(0deg, rgba(255,255,255,.96), rgba(255,255,255,.88)); }
   .steps, .team-grid, .why-grid { grid-template-columns: 1fr; }
   .why-grid { gap: 32px; }
