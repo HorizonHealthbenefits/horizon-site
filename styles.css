@@ -36,6 +36,8 @@ section { padding: 96px 0; }
 h1, h2 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
 h1 em, h2 em { font-style: italic; color: var(--orange); }
 h2 { font-size: clamp(30px, 4vw, 44px); }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
 .eyebrow {
   font-size: 12.5px;
   font-weight: 700;
@@ -106,7 +108,7 @@ h2 { font-size: clamp(30px, 4vw, 44px); }
 .hero h1 { font-size: clamp(40px, 5.6vw, 64px); line-height: 1.04; }
 .hero .lead { font-size: 18.5px; color: var(--ink-2); margin: 22px 0 32px; max-width: 520px; }
 .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; }
-.hero-trust { list-style: none; padding: 0; margin: 30px 0 0; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.hero-trust { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 8px; font-size: 14px; font-weight: 600; color: var(--ink-2); }
 .hero-trust li::before { content: "✓"; color: var(--orange); font-weight: 800; margin-right: 7px; }
 
 /* ---------- trust strip ---------- */
@@ -119,9 +121,12 @@ h2 { font-size: clamp(30px, 4vw, 44px); }
 
 /* ---------- coverage ---------- */
 .cov-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+/* subgrid lines up tag / title / text / link across every card in a row */
 .cov-card {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  row-gap: 0;
   text-decoration: none;
   background: #fff;
   border: 1px solid var(--line);
@@ -130,9 +135,11 @@ h2 { font-size: clamp(30px, 4vw, 44px); }
   transition: border-color .15s, box-shadow .15s, transform .15s;
 }
 .cov-card:hover { border-color: var(--orange); box-shadow: 0 18px 40px -24px rgba(20,23,31,.35); transform: translateY(-3px); }
-.cov-tag { align-self: flex-start; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #9A4A14; background: var(--orange-soft); border-radius: 99px; padding: 5px 11px; }
+.cov-tag { justify-self: start; align-self: start; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #9A4A14; background: var(--orange-soft); border-radius: 99px; padding: 5px 11px; }
 .cov-card h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: -.01em; margin: 18px 0 10px; }
-.cov-card p { font-size: 15px; color: var(--ink-2); margin: 0 0 22px; flex: 1; }
+.cov-card p { font-size: 15px; color: var(--ink-2); margin: 0 0 22px; }
+.cov-link { align-self: end; }
+.cov-card h3 { text-wrap: wrap; }
 .cov-link { font-weight: 700; font-size: 14.5px; color: var(--orange); }
 .fine { text-align: center; font-size: 12.5px; color: var(--muted); margin: 28px 0 0; }
 
