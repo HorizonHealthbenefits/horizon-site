@@ -1,5 +1,5 @@
 /* Horizon Health Benefits — marketing site
-   Matches the ads and lead form: Fraunces serif headlines, Inter body,
+   Matches the lead form: bold Inter headlines and body,
    Horizon Orange #E8610A on warm neutrals. */
 
 :root {
@@ -14,7 +14,7 @@
   --bg: #FFFFFF;
   --dark: #1D232C;
   --max-width: 1140px;
-  --serif: Fraunces, Georgia, "Times New Roman", serif;
+  --serif: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -33,8 +33,8 @@ a { color: inherit; }
 section { padding: 96px 0; }
 .center { text-align: center; margin-top: 44px; }
 
-h1, h2 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; margin: 0; }
-h1 em, h2 em { font-style: italic; color: var(--orange); }
+h1, h2 { font-family: var(--serif); font-weight: 800; letter-spacing: -0.025em; line-height: 1.08; margin: 0; }
+h1 em, h2 em { font-style: normal; color: var(--orange); }
 h2 { font-size: clamp(30px, 4vw, 44px); }
 h1, h2, h3 { text-wrap: balance; }
 p { text-wrap: pretty; }
@@ -136,7 +136,7 @@ p { text-wrap: pretty; }
 }
 .cov-card:hover { border-color: var(--orange); box-shadow: 0 18px 40px -24px rgba(20,23,31,.35); transform: translateY(-3px); }
 .cov-tag { justify-self: start; align-self: start; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #9A4A14; background: var(--orange-soft); border-radius: 99px; padding: 5px 11px; }
-.cov-card h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: -.01em; margin: 18px 0 10px; }
+.cov-card h3 { font-family: var(--serif); font-weight: 800; font-size: 21px; letter-spacing: -.015em; margin: 18px 0 10px; }
 .cov-card p { font-size: 15px; color: var(--ink-2); margin: 0 0 22px; }
 .cov-link { align-self: end; }
 .cov-card h3 { text-wrap: wrap; }
@@ -147,7 +147,7 @@ p { text-wrap: pretty; }
 .how { background: var(--cream); }
 .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .steps li { background: #fff; border: 1px solid #EFE7DA; border-radius: 18px; padding: 30px 28px; }
-.step-num { font-family: var(--serif); font-size: 44px; font-weight: 600; color: var(--orange); line-height: 1; }
+.step-num { font-family: var(--serif); font-size: 40px; font-weight: 800; color: var(--orange); line-height: 1; }
 .steps h3 { font-size: 19px; margin: 16px 0 8px; }
 .steps p { font-size: 15px; color: var(--ink-2); margin: 0; }
 
@@ -166,7 +166,7 @@ p { text-wrap: pretty; }
 .team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 920px; margin: 0 auto; }
 .team-card { display: flex; gap: 24px; align-items: flex-start; border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
 .team-card img { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
-.team-card h3 { font-family: var(--serif); font-weight: 600; font-size: 24px; margin: 4px 0 2px; }
+.team-card h3 { font-family: var(--serif); font-weight: 800; font-size: 21px; letter-spacing: -.015em; margin: 4px 0 2px; }
 .team-card .role { font-size: 14px; font-weight: 600; color: var(--ink-2); }
 .team-card .npn { font-size: 13px; font-weight: 700; color: #15803D; margin: 8px 0 10px; }
 .team-card p { font-size: 15px; color: var(--ink-2); margin: 0; }
